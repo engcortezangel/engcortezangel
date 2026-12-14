@@ -1,6 +1,6 @@
 <h1>Hi, I'm Angel! 👋 <a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<h2> IT Infrastructure & Network Operations | NOC Analyst | A Woman in Tech </h2>
+<h2> IT Infrastructure & Network Operations | A Woman in Tech </h2>
 
 I am an IT professional with hands-on experience in Network Operations Center (NOC), IT Infrastructure Management, Systems Administration, and Technical Operations within a fintech environment.
 
