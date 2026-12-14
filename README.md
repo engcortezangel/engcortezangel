@@ -8,7 +8,7 @@ My experience involves monitoring and maintaining production infrastructure, inv
 
 I believe in continuous learning, technical excellence, and building reliable technology environments through practical experience and proper documentation.
 
-                                  MONITOR | MAINTAIN | TROUBLESHOOT | SECURE | IMPROVE
+  MONITOR | MAINTAIN | TROUBLESHOOT | SECURE | IMPROVE
 
 <h2>👩🏻‍💻 About Me </h2>
 
