@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to_Work-Infra_%7C_NOC_%7C_SysAdmin_%7C_Network_%7C_SOC-brightgreen?style=for-the-badge" />
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
