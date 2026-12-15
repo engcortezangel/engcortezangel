@@ -1,11 +1,16 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Women in Tech banner" width="100%" />
+</p>
+
 <h1 align="center">Hi, I'm Angel! 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&center=true&vCenter=true&width=750&lines=A+Women+in+Tech;NOC+Analyst+%7C+24%2F7+Fintech+Operations;180%2B+Servers+%C2%B7+100%2B+Systems+Monitored;PCI+DSS+%C2%B7+SOC+2+Compliance+Support;Targeting+Infrastructure+%2F+Systems+%2F+Network+%2F+SOC+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&center=true&vCenter=true&width=750&lines=A+Woman+in+Tech;NOC+Analyst+%7C+24%2F7+Fintech+Operations;180%2B+Servers+%C2%B7+100%2B+Systems+Monitored;PCI+DSS+%C2%B7+SOC+2+Compliance+Support;Targeting+Infrastructure+%2F+Systems+%2F+Network+%2F+SOC+Roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://your-username.github.io"><img src="https://img.shields.io/badge/-Portfolio-ff7eb3?&style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ---
@@ -13,6 +18,8 @@
 ## 👩🏻‍💻 About Me
 
 NOC Analyst in a 24/7 fintech/EMI environment, administering 180+ Windows and Linux servers and monitoring 100+ infrastructure systems in rotational NOC/SOC shifts. I support incident response, patching, SSL management, and security controls, and I contributed to PCI DSS and SOC 2 Type 1 certifications. Computer Engineering graduate with Cisco networking training, targeting Infrastructure, Systems/Network Administration, NOC Engineer, or SOC Analyst roles.
+
+📌 My full experience, compliance exposure, and certifications are on my [portfolio website](https://your-username.github.io).
 
 ---
 
@@ -95,101 +102,6 @@ Documented troubleshooting runbooks translating NOC incident patterns into repea
 
 **Tools:** Markdown, Bash diagnostic scripts
 
-## 💼 Experience
-
----
-
-### Network Operations Center (NOC) Analyst | Infrastructure & Network Department
-
-<details>
-<summary><b>📡 Infrastructure & Network Monitoring</b></summary>
-
-- Monitor **100+ infrastructure systems** in rotational NOC/SOC shifts
-- Track uptime, bandwidth, latency, packet loss, and hardware status across ISP links, VPNs, firewalls, switches, routers, servers, and cloud services
-- Use PRTG, Grafana, Zabbix, Datadog, and MRTG to detect degradation and operational anomalies early
-- Verify production systems, transaction platforms, APIs, and scheduled jobs
-</details>
-
-<details>
-<summary><b>🚨 Incident Management & Escalation</b></summary>
-
-- Respond to outages, ISP failures, and alerts with first-level diagnosis, isolation, and validation
-- Escalate critical issues to the right teams and management via the escalation matrix
-- Coordinate restoration and track resolution until service normalizes
-- Produce incident tickets, outage reports, escalation logs, RCA documentation, and shift endorsement reports
-</details>
-
-<details>
-<summary><b>🖥️ Server & Systems Administration</b></summary>
-
-- Administer **180+ Windows and Linux servers** across production environments
-- Handle server provisioning, resource allocation, storage expansion, and backup/restoration on VMware vSphere/ESXi
-- Maintain **SSL certificates across 100+ servers and services** through proactive monitoring and renewal to prevent certificate-related disruptions
-- Implement a **90-day password expiration policy** through Active Directory and GPO
-- Manage users in Active Directory and maintain DNS and DHCP services
-</details>
-
-<details>
-<summary><b>🔧 Maintenance, Change & Network Support</b></summary>
-
-- Perform scheduled maintenance: Windows updates, backup verification, Linux log cleanup, and server health checks, plus after-hours maintenance with senior engineers
-- Configure and maintain network connectivity: wireless access points, IP addressing, and firewall IP whitelisting (UAT/PROD)
-- Configure VPN access and monitor bandwidth through MRTG
-- Assist seniors with cabling and network setup of branch/ATM devices
-- Support DR exercises, failover testing, and approved change procedures
-</details>
-
-<details>
-<summary><b>🔒 Security & Compliance Support</b></summary>
-
-- Contributed to **PCI DSS Certification (March 2026)** and **SOC 2 Type 1 Certification (January 2026)** with the Information Security team, supporting security controls, infrastructure assessments, and access management to protect cardholder data
-- Coordinate with SOC and InfoSec teams on infrastructure-related security incidents
-- Watch for suspicious traffic or unauthorized activity
-- Follow access governance controls, NDA obligations, and escalation protocols
-</details>
-
-<details>
-<summary><b>🎧 Technical Support & Vendor Coordination</b></summary>
-
-- Provide technical support for account lockouts, password resets, and VPN issues
-- Coordinate with vendors including Zscaler, Datadog, and SolarWinds
-- Served as Point of Contact (PoC) when testing SolarWinds, Zscaler, and Datadog for internal purchasing
-- Track requests through Google Workspace Admin Console
-</details>
-
-<details>
-<summary><b>📝 Documentation & Reporting</b></summary>
-
-- Maintain incident records, maintenance logs, escalation records, and shift handover notes
-- Deliver daily, weekly, and monthly reports: uptime, bandwidth utilization, ISP monitoring, infrastructure health, incidents/outages
-- Keep records audit-ready for compliance and management review
-</details>
-
-### IT Support & Network Intern
-
-<details>
-<summary><b>📶 Internship Highlights</b></summary>
-
-- Assisted with on-site **network scoping and assessment**, gathering client requirements and supporting network planning
-- Analyzed wireless performance with **Ekahau**, identifying interference zones to improve coverage and signal strength
-- Maintained documentation, compliance records, software licenses, and purchase documents to keep processes audit-ready
-</details>
-
----
-
-## 🚀 Featured Projects
-
-| Project | What I Did | Outcome |
-|---|---|---|
-| 🔑 **90-Day Password Policy** | Implemented via AD Group Policy with notifications prompting users to change passwords | Stronger access security |
-| 🔐 **SSL Certificate Lifecycle** | Monitored and renewed certificates using NPM and Ammune tools | **100+** servers/services covered; **[0]** expiry incidents |
-| 🖥️ **Server Fleet Administration** | Provisioning, storage, backup, and patching on VMware | **180+** servers supported |
-| 🛡️ **PCI DSS & SOC 2 Type 1** | Supported controls, infrastructure assessments, and access management | Certified March 2026 / January 2026 |
-| 🧪 **Monitoring Tool Evaluation** | Acted as PoC testing SolarWinds, Zscaler, and Datadog | Input for internal purchasing decision |
-| 📶 **Wireless Survey (Internship)** | Analyzed coverage with Ekahau and identified interference zones | Improved coverage and signal strength |
-
-> 📌 *Sanitized templates (incident report, RCA, shift handover) are in my pinned repositories.*
-
 ---
 
 ## 🔄 Incident Escalation Workflow
@@ -208,31 +120,5 @@ flowchart LR
 ```
 
 ---
-
-## 🛡️ Compliance Exposure
-
-| Framework | Involvement |
-|---|---|
-| **PCI DSS** (certified Mar 2026) | Supported security controls, infrastructure assessments, and access management to protect cardholder data |
-| **SOC 2 Type 1** (certified Jan 2026) | Supported controls and evidence with the Information Security team |
-| **Audit readiness** | Maintained compliance records, licenses, and documentation (internship and current role) |
-
----
-
-## 📜 Training & Certifications
-
-| Credential | Date |
-|---|---|
-| CTIA III: Cyber Threat Intelligence Analysis III (TESDA) | Nov 2026 |
-| DevNet Associate | Jan 2025 |
-| CCNA: Enterprise Networking, Security, and Automation | Dec 2024 |
-| CCNA: Switching, Routing, and Wireless Essentials | Jan 2024 |
-| CCNA: Introduction to Networks | May 2023 |
-
----
-
-## 📬 Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
 
 <p align="center"><sub>⚡ Uptime is a team sport.</sub></p>
