@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Angel! 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&center=true&vCenter=true&width=750&lines=A+Woman+in+Tech;NOC+Analyst+%7C+24%2F7+Fintech+Operations;180%2B+Servers+%C2%B7+100%2B+Systems+Monitored;PCI+DSS+%C2%B7+SOC+2+Compliance+Support;Targeting+Infrastructure+%2F+Systems+%2F+Network+%2F+SOC+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&center=true&vCenter=true&width=750&lines=A+Woman+in+Tech;NOC+Analyst+%7C+24%2F7+Fintech+Operations;MONITOR+%C2%B7+MAINTAIN+%C2%B7+TROUBLESHOOT+%C2%B7+SECURE+%C2%B7+IMPROVE;Building%2C+Monitoring%2C+and+Securing+Infrastructure" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,7 +13,9 @@
 
 ## 👩🏻‍💻 About Me
 
-NOC Analyst in a 24/7 fintech/EMI environment, administering 180+ Windows and Linux servers and monitoring 100+ infrastructure systems in rotational NOC/SOC shifts. I support incident response, patching, SSL management, and security controls, and I contributed to PCI DSS and SOC 2 Type 1 certifications. Computer Engineering graduate with Cisco networking training, targeting Infrastructure, Systems/Network Administration, NOC Engineer, or SOC Analyst roles.
+I keep critical systems online when it matters most, in a 24/7 fintech environment where downtime isn't an inconvenience, it's a financial and compliance risk. I administer 180+ Windows and Linux servers and monitor 100+ systems around the clock, catching issues before they become outages and resolving incidents under real SLA pressure. My day-to-day spans server provisioning, patching, backup verification, network monitoring, and troubleshooting across Windows and Linux environments, along with hands-on work with firewalls, VPNs, SSL lifecycle management, and Active Directory. I built the home labs below to go deeper than my day job requires, because I'd rather prove I understand a system than just say I've used it.
+
+**What I bring:** operational discipline under pressure, a habit of verifying fixes instead of assuming they worked, and the curiosity to rebuild what I monitor so I actually understand how it breaks.
 
 📌 My full experience, compliance exposure, and certifications are on my [portfolio website](https://your-username.github.io).
 
