@@ -13,11 +13,16 @@
 
 ## 👩🏻‍💻 About Me
 
-I keep critical systems online when it matters most, in a 24/7 fintech environment where downtime isn't an inconvenience, it's a financial and compliance risk. I administer 180+ Windows and Linux servers and monitor 100+ systems around the clock, catching issues before they become outages and resolving incidents under real SLA pressure. My day-to-day spans server provisioning, patching, backup verification, network monitoring, and troubleshooting across Windows and Linux environments, along with hands-on work with firewalls, VPNs, SSL lifecycle management, and Active Directory. I built the home labs below to go deeper than my day job requires, because I'd rather prove I understand a system than just say I've used it.
+I'm an IT professional with hands-on experience supporting critical infrastructure in a 24/7 fintech operations environment, where system availability, reliability, and security are essential. I work with 180+ Windows and Linux servers and monitor 100+ infrastructure systems, helping maintain operational stability through proactive monitoring, alert investigation, troubleshooting, and incident resolution.
+
+My experience covers server provisioning, resource management, OS patching, backup and restoration, network monitoring, and infrastructure maintenance. I also work with technologies involving firewalls, VPNs, SSL certificate lifecycle management, Active Directory, and virtualization.
+
+Beyond my day-to-day responsibilities, I build hands-on home labs to deepen my understanding of infrastructure, networking, systems administration, and cybersecurity. I enjoy experimenting with technologies, troubleshooting technical challenges, documenting implementations, and turning what I learn into practical projects.
+
 
 **What I bring:** operational discipline under pressure, a habit of verifying fixes instead of assuming they worked, and the curiosity to rebuild what I monitor so I actually understand how it breaks.
 
-📌 My full experience, compliance exposure, and certifications are on my [portfolio website](https://your-username.github.io).
+📌 Explore my [portfolio website](https://your-username.github.io) for more about my professional experience, technical projects, achievements, and certifications. 
 
 ---
 
