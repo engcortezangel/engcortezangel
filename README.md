@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Angel! 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&center=true&vCenter=true&width=750&lines=A+Woman+in+Tech;NOC+Analyst+%7C+24%2F7+Fintech+Operations;MONITOR+%C2%B7+MAINTAIN+%C2%B7+TROUBLESHOOT+%C2%B7+SECURE+%C2%B7+IMPROVE;Building%2C+Monitoring%2C+and+Securing+Infrastructure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1500&center=true&vCenter=true&width=750&lines=Woman+in+Tech+%F0%9F%92%BB;Working+Across+Rotational+Shifts;MONITOR+%C2%B7+MAINTAIN+%C2%B7+TROUBLESHOOT+%C2%B7+IMPROVE" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ## 👩🏻‍💻 About Me
 
-I'm an IT professional with hands-on experience supporting critical infrastructure in a 24/7 fintech operations environment, where system availability, reliability, and security are essential. I work with 180+ Windows and Linux servers and monitor 100+ infrastructure systems, helping maintain operational stability through proactive monitoring, alert investigation, troubleshooting, and incident resolution.
+I'm an IT professional with hands-on experience supporting infrastructure in a 24/7 fintech operations environment, where system availability, reliability, and security are essential. I work with 180+ Windows and Linux servers and monitor 100+ infrastructure systems, helping maintain operational stability through proactive monitoring, alert investigation, troubleshooting, and incident resolution.
 
 My experience covers server provisioning, resource management, OS patching, backup and restoration, network monitoring, and infrastructure maintenance. I also work with technologies involving firewalls, VPNs, SSL certificate lifecycle management, Active Directory, and virtualization.
 
@@ -21,6 +21,8 @@ Beyond my day-to-day responsibilities, I build hands-on home labs to deepen my u
 
 
 **What I bring:** operational discipline under pressure, a habit of verifying fixes instead of assuming they worked, and the curiosity to rebuild what I monitor so I actually understand how it breaks.
+
+
 
 📌 Explore my [portfolio website](https://your-username.github.io) for more about my professional experience, technical projects, achievements, and certifications. 
 
